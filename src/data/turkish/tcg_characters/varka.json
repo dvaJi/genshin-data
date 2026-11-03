@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "Varka",
+  "title": "\"Poyraz Şövalyesi\" Varka",
+  "desc": "Kötülüğü biçen fani demir kılıç.",
+  "attributes": {
+    "hp": 12,
+    "card_type": "Karakter Kartı",
+    "energy": 3,
+    "element": "Rüzgar",
+    "weapon": "Çift Elli Kılıç",
+    "faction": [
+      "Mondstadt"
+    ],
+    "source": "Varka'yı Kedi Kuyruğu'nda bir düelloya davet etme ve onunla yaptığın Dostluk Düellosunu kazanma ödülü."
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "Favonius Kılıç Tekniği: Dans Eden Parıltı",
+      "desc": "? ? verir.",
+      "skillTag": [
+        "Normal Saldırı"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Rüzgar",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "Nötr Element",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "Rüzgarın İnfazı",
+      "desc": "? ? verir ve kendine <span style=\"color:#FFFFFFFF\">Fırtına Hücumu</span> ekler. Sahada herhangi bir Ateş, Su, Elektrik veya Buz karakterin varsa, bu karakter bu öncelik sırasına göre ilgili Element Tesirini kazanır.",
+      "skillTag": [
+        "Element Becerisi"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Rüzgar",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "Kuzey Rüzgarının Tezahürü",
+      "desc": "? <span style=\"color:#80FFD7FF\">Rüzgar Hasarı</span> verir. Sahada herhangi bir Ateş, Su, Elektrik veya Buz karakterin varsa, bu Hasar bu öncelik sırasına göre ilgili Element Hasarına dönüşür. Beceri sona erdikten sonra ek 2 <span style=\"color:#80FFD7FF\">Rüzgar Hasarı</span> verir.",
+      "skillTag": [
+        "Element Patlaması"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Rüzgar",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "Enerji",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "바르카",
+  "title": "북풍 기사·바르카",
+  "desc": "악을 베는 인간의 검",
+  "attributes": {
+    "hp": 12,
+    "card_type": "캐릭터 카드",
+    "energy": 3,
+    "element": "바람 원소",
+    "weapon": "양손검",
+    "faction": [
+      "몬드"
+    ],
+    "source": "캣테일 술집에서 바르카 초대 및 친선 대전 난이도 승리 후 획득"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "페보니우스 검술·빛의 검무",
+      "desc": "?를 ?pt 준다.",
+      "skillTag": [
+        "일반 공격"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "바람 원소",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "무색 원소",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "열풍의 추락",
+      "desc": "?를 ?pt 주고, 자신에게 <span style=\"color:#FFFFFFFF\">광풍</span>을 부착한다. 아군 필드에 불/물/번개/얼음 원소 캐릭터가 있을 경우, 해당 우선순위에 따라 자신에게 상응하는 원소 부여를 부착한다.",
+      "skillTag": [
+        "원소전투 스킬"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "바람 원소",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "내가 곧 북풍이다",
+      "desc": "<span style=\"color:#80FFD7FF\">바람 원소 피해</span>를 ?pt 준다. 아군 필드에 불/물/번개/얼음 원소 캐릭터가 있을 경우, 해당 우선순위에 따라 상응하는 원소 피해로 변경된다. 스킬 종료 후 다시 <span style=\"color:#80FFD7FF\">바람 원소 피해</span>를 2pt 준다.",
+      "skillTag": [
+        "원소폭발"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "바람 원소",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "원소 에너지",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

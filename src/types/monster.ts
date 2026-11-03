@@ -46,24 +46,24 @@ export interface Stats {
 }
 
 export interface Base {
-    hp:       number;
-    attack:   number;
+    hp?:      number;
+    attack?:  number;
     defense?: number;
 }
 
 export interface Curve {
-    hp:      string;
-    attack:  string;
-    defense: string;
+    hp?:      string;
+    attack?:  string;
+    defense?: string;
 }
 
 export interface Resistance {
-    physical: number;
-    pyro:     number;
-    dendro:   number;
-    hydro:    number;
-    geo:      number;
-    anemo:    number;
-    cryo:     number;
-    electro:  number;
+    physical?: number;
+    pyro?:     number;
+    dendro?:   number;
+    hydro?:    number;
+    geo?:      number;
+    anemo?:    number;
+    cryo?:     number;
+    electro?:  number;
 }

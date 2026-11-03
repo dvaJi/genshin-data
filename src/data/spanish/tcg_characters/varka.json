@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "Varka",
+  "title": "Varka - El Caballero de Boreas",
+  "desc": "Una espada de hierro de mortal para aplastar el mal.",
+  "attributes": {
+    "hp": 12,
+    "card_type": "Carta de personaje",
+    "energy": 3,
+    "element": "Anemo",
+    "weapon": "Mandoble",
+    "faction": [
+      "Mondstadt"
+    ],
+    "source": "Se obtiene tras retar y ganar a Varka en un duelo amistoso en la taberna Cola de Gato"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "Técnica de espada Favonius: Vals fulgurante",
+      "desc": "Inflige ? nc] de ?.",
+      "skillTag": [
+        "Ataque Normal"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anemo",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "Dado indefinido",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "Tempestad precipitante",
+      "desc": "Inflige ? nc] de ? y obtiene el efecto de <span style=\"color:#FFFFFFFF\">Sturm und Drang</span>. Si en tu campo hay algún personaje Pyro, Hydro, Electro o Cryo, Varka obtiene el imbuimiento del elemento correspondiente según dicho orden de prioridad.",
+      "skillTag": [
+        "Habilidad Elemental"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anemo",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "Soy el viento boreal",
+      "desc": "Inflige ? nc] de <span style=\"color:#80FFD7FF\">Daño Anemo</span>. Si en tu campo hay algún personaje Pyro, Hydro, Electro o Cryo, pasa a infligir daño del elemento correspondiente según dicho orden de prioridad. Tras terminar la habilidad, inflige 2 pts. de <span style=\"color:#80FFD7FF\">Daño Anemo</span>.",
+      "skillTag": [
+        "Habilidad Definitiva"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anemo",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "Energía",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

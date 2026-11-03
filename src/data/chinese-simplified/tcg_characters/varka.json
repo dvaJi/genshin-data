@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "法尔伽",
+  "title": "北风骑士·法尔伽",
+  "desc": "凡铁之剑，斩魔之锋。",
+  "attributes": {
+    "hp": 12,
+    "card_type": "角色牌",
+    "energy": 3,
+    "element": "风元素",
+    "weapon": "双手剑",
+    "faction": [
+      "蒙德"
+    ],
+    "source": "在猫尾酒馆中邀请法尔伽进行对局，在友好对局难度中获得胜利后获取"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "西风剑术·流光之舞",
+      "desc": "造成?点?。",
+      "skillTag": [
+        "普通攻击"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "风元素",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "无色元素",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "烈风终坠",
+      "desc": "造成?点?，自身附属<span style=\"color:#FFFFFFFF\">狂飙突进</span>，若我方场上存在火/水/雷/冰元素角色时，自身按照此优先级附属对应元素附魔。",
+      "skillTag": [
+        "元素战技"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "风元素",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "我即朔风",
+      "desc": "造成?点<span style=\"color:#80FFD7FF\">风元素伤害</span>，若我方场上存在火/水/雷/冰元素角色时，按照此优先级改为造成对应的元素伤害。此技能结束后，再造成2点<span style=\"color:#80FFD7FF\">风元素伤害</span>。",
+      "skillTag": [
+        "元素爆发"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "风元素",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "充能",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

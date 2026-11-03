@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "ファルカ",
+  "title": "北風騎士・ファルカ",
+  "desc": "魔を掃う凡鉄の剣。",
+  "attributes": {
+    "hp": 12,
+    "card_type": "キャラカード",
+    "energy": 3,
+    "element": "風元素",
+    "weapon": "両手剣",
+    "faction": [
+      "モンド"
+    ],
+    "source": "キャッツテールでファルカを招待し、友好対戦に勝利することで獲得"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "西風剣術・流光の舞",
+      "desc": "?を?与える。",
+      "skillTag": [
+        "通常攻撃"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "無色元素",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "堕ちる烈風",
+      "desc": "?を?与え、自身に<span style=\"color:#FFFFFFFF\">疾風怒濤</span>を付与する。味方のフィールド上に炎/水/雷/氷元素キャラクターが存在する場合、この優先順位に従って自身に対応する元素付与を行う。",
+      "skillTag": [
+        "元素スキル"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "我こそ朔風",
+      "desc": "<span style=\"color:#80FFD7FF\">風元素ダメージ</span>を?与える。味方フィールド上に炎/水/雷/氷元素キャラクターが存在する場合、この優先順位に従って該当する元素ダメージへと変わる。このスキル終了後、さらに<span style=\"color:#80FFD7FF\">風元素ダメージ</span>を2与える。",
+      "skillTag": [
+        "元素爆発"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "チャージ",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

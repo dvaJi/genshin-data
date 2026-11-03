@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "法爾伽",
+  "title": "北風騎士·法爾伽",
+  "desc": "凡鐵之劍，斬魔之鋒。",
+  "attributes": {
+    "hp": 12,
+    "card_type": "角色牌",
+    "energy": 3,
+    "element": "風元素",
+    "weapon": "雙手劍",
+    "faction": [
+      "蒙德"
+    ],
+    "source": "在貓尾酒館中邀請法爾伽進行對局，在友好對局難度中獲得勝利後獲得"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "西風劍術·流光之舞",
+      "desc": "造成?點?。",
+      "skillTag": [
+        "普通攻擊"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "無色元素",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "烈風終墜",
+      "desc": "造成?點?，自身附屬<span style=\"color:#FFFFFFFF\">狂飆突進</span>，若我方場上存在火/水/雷/冰元素角色時，自身按照此優先順序附屬對應元素附魔。",
+      "skillTag": [
+        "元素戰技"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "我即朔風",
+      "desc": "造成?點<span style=\"color:#80FFD7FF\">風元素傷害</span>，若我方場上存在火/水/雷/冰元素角色時，按照此優先順序改為造成對應的元素傷害。此技能結束後，再造成2點<span style=\"color:#80FFD7FF\">風元素傷害</span>。",
+      "skillTag": [
+        "元素爆發"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "風元素",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "充能",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

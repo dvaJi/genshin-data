@@ -1,0 +1,81 @@
+{
+  "_id": 1517,
+  "id": "varka",
+  "shareId": 630,
+  "name": "Varka",
+  "title": "Varka · Chevalier de Borée",
+  "desc": "L'épée en fer de mortel destinée à anéantir le mal.",
+  "attributes": {
+    "hp": 12,
+    "card_type": "Carte de personnage",
+    "energy": 3,
+    "element": "Anémo",
+    "weapon": "Épée à deux mains",
+    "faction": [
+      "Mondstadt"
+    ],
+    "source": "Récompense pour avoir invité Varka à une partie amicale dans La Queue de Chat et remporté la victoire"
+  },
+  "skills": [
+    {
+      "id": "favonius_bladework_dancing_radiance",
+      "name": "Escrime de Favonius - Valse radieuse",
+      "desc": "Inflige ? nc] de ?.",
+      "skillTag": [
+        "Attaque normale"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anémo",
+          "count": 1
+        },
+        {
+          "_id": 1109,
+          "id": "unaligned_element",
+          "type": "Élément neutre",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "windbound_execution",
+      "name": "Exécution liée au vent",
+      "desc": "Inflige ? nc] de ? et accorde une <span style=\"color:#FFFFFFFF\">charge de tempête</span> au personnage affecté. Si un personnage Pyro, Hydro, Électro ou Cryo est sur votre terrain, le personnage affecté obtient un enchantement élémentaire correspondant selon cet ordre de priorité.",
+      "skillTag": [
+        "Compétence élémentaire"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anémo",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "northwind_avatar",
+      "name": "Avatar du vent du nord",
+      "desc": "Inflige ? nc] de <span style=\"color:#80FFD7FF\">DGT Anémo</span>. Si un personnage Pyro, Hydro, Électro ou Cryo est sur votre terrain, les DGT infligés sont convertis en l'élément correspondant selon cet ordre de priorité. Après la fin de cette capacité : Inflige 2 pts de <span style=\"color:#80FFD7FF\">DGT Anémo</span> supplémentaires.",
+      "skillTag": [
+        "Déchaînement élémentaire"
+      ],
+      "points": [
+        {
+          "_id": 1105,
+          "id": "anemo",
+          "type": "Anémo",
+          "count": 3
+        },
+        {
+          "_id": 1110,
+          "id": "energy",
+          "type": "Charge",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

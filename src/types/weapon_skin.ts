@@ -10,7 +10,6 @@ export interface WeaponSkin {
     is_sublimation: boolean;
     group:          Group | null;
     item_id:        number;
-    tag_type?:      string;
     icon_path:      string;
     image_path:     string;
 }
