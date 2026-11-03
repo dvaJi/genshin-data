@@ -1,3 +1,33 @@
+## [0.64.0](https://github.com/dvaJi/genshin-data/compare/0.63.2...0.64.0) (2026-11-02)
+
+### Features
+
+- GI data **v7.2**: 2 new characters (Mitya, Valeriy), 1 new weapon, new Snezhnaya foods,
+  furnishings, achievements and TCG cards
+
+### Fixes
+
+- strip every remaining inline game markup from emitted strings (7.2 census): `{M#…}/{F#…}`
+  gender variants (~22k occurrences across voices, geography, domains, weapon passives, outfits,
+  material sources, achievements), `{NON_BREAK_SPACE}` (523), generic `{MATEAVATAR#SEXPRO[a|b]}` /
+  `{PLAYERAVATAR#SEXPRO[a|b]}` pronouns and orphan `{LINK#…}` tokens. Convention: the male variant
+  wins, and lone/unterminated variant tokens keep their content instead of being silently dropped
+- 7.2 marker syntax: `{PARAM#…|nSn:I}` integer format, `{RUBY#…}` reading guides,
+  `{REGEX#UNICODE[…]}` glyph refs, and `{LINK#TE…}` enhanced-constellation links
+- malformed upstream markers are tolerated: `{/LINK` without a closing brace and
+  `{LAYOUT_…}` triples in any language order no longer leak raw syntax
+- TCG descriptions: `{PLURAL#…}` selectors resolve to their first variant when the skill has no
+  damage base (raw tokens leaked in es/fr/pt/ru TCG descriptions since forever)
+- achievements: drop the stale 7.1 `land_of_surging_shadows` category (renamed upstream to
+  `land_of_surging_shadows_i/ii`), which duplicated goal id 70
+
+### Backfill (yatta, dump gaps)
+
+- food: Mitya's Ice Cream (132054) and Valeriy's Ice Cream (132055) — exploration collectibles
+  with no CookRecipe row
+- monsters: Shaleshell (28021004) and Tiny Ironquill (28021603) — absent from
+  MonsterExcelConfigData
+
 ## [0.63.2](https://github.com/dvaJi/genshin-data/compare/0.63.1...0.63.2) (2026-10-29)
 
 ### Fixes
