@@ -123,4 +123,52 @@ describe('schemas', () => {
     expect(char.safeParse(actionOk).success).toBe(false);
     expect(action.safeParse(charOk).success).toBe(false);
   });
+
+  test('yatta-backed categories validate their structure', () => {
+    // Namecards: rarity may be null, text fields optional.
+    const namecard = schemas.namecards;
+    expect(
+      namecard.safeParse({ _id: 210001, id: 'a', name: 'A', type: 'bond', rarity: 4, icon: 'x', description: 'd', description_special: '', source: 's' }).success
+    ).toBe(true);
+    expect(namecard.safeParse({ _id: 210001, id: 'a', name: '', rarity: null }).success).toBe(false);
+
+    // Books: at least one volume; volume ids are numeric.
+    const book = schemas.books;
+    const bookOk = { _id: 1, id: 'a', name: 'A', rarity: 4, icon: 'x', volumes: [{ _id: 100188, name: 'V1', description: 'd', storyId: '15' }] };
+    expect(book.safeParse(bookOk).success).toBe(true);
+    expect(book.safeParse({ ...bookOk, volumes: [] }).success).toBe(false);
+    expect(book.safeParse({ ...bookOk, volumes: [{ _id: 'x', name: 'V', description: '' }] }).success).toBe(false);
+
+    // Quests: chapter_title is the display field (may be empty on upstream translation gaps);
+    // stories non-empty.
+    const quest = schemas.quests;
+    const questOk = {
+      _id: 1704,
+      id: 'hour_of_ruin',
+      type: 'aq',
+      chapter_num: 'Chapter VII: Act V',
+      chapter_title: 'Hour of Ruin',
+      chapter_icon: null,
+      chapter_image_title: 'Snezhnaya',
+      chapter_count: 1,
+      stories: [{ _id: 7030, title: 'Like Melting Snow', description: '', rewards: [{ _id: 202, name: 'Mora', count: 100, rank: 3 }] }],
+    };
+    expect(quest.safeParse(questOk).success).toBe(true);
+    expect(quest.safeParse({ ...questOk, stories: [] }).success).toBe(false);
+    expect(quest.safeParse({ ...questOk, type: 'xx' }).success).toBe(false);
+    expect(quest.safeParse({ ...questOk, name: 'Hour of Ruin' }).success).toBe(true); // extra keys tolerated
+    // An empty localized title is an upstream translation gap: allowed (advisory), unlike the id.
+    expect(quest.safeParse({ ...questOk, chapter_title: '' }).success).toBe(true);
+    // Rewards without a resolvable slug keep the raw dump id (id optional).
+    expect(quest.safeParse({ ...questOk, stories: [{ _id: 1, title: 't', description: '', rewards: [{ _id: 59432, count: 1 }] }] }).success).toBe(true);
+
+    // Furnishing sets: category/type are the dump furnType enum or null.
+    const set = schemas.furnishing_sets;
+    const setOk = { _id: 1, id: 'a', name: 'A', description: 'd', icon: 'x', category: 'outdoor', type: 'set', items: [{ _id: 370503, id: 'tent', name: 'Tent', count: 1, rarity: 3 }] };
+    expect(set.safeParse(setOk).success).toBe(true);
+    expect(set.safeParse({ ...setOk, category: null, type: null }).success).toBe(true);
+    expect(set.safeParse({ ...setOk, category: 'garage' }).success).toBe(false);
+    // Membership items may be unresolvable (kept raw for cross-checking).
+    expect(set.safeParse({ ...setOk, items: [{ _id: 999999, id: null, name: null, count: 2 }] }).success).toBe(true);
+  });
 });

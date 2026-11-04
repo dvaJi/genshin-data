@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animali terrestri",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Un Riccio batuffoloso rimasto sigillato nel ghiaccio, appartenente quindi a un'antica stirpe.\nProprio come il ghiaccio e la neve scolpiti dai venti gelidi avevano contorni nitidi e freschi, le piccole creature oggi note come Ricci batuffolosi erano anch'essi esseri ostili e taglienti. Tuttavia, nessuno studioso è mai riuscito davvero a scovare i giganteschi Ricci batuffolosi descritti nei racconti della tradizione. Forse perché questi esseri primordiali possedevano la capacità di mutare forma.",
+  "description": "Un Riccio batuffoloso rimasto sigillato nel ghiaccio, appartenente quindi a un'antica stirpe.\\nProprio come il ghiaccio e la neve scolpiti dai venti gelidi avevano contorni nitidi e freschi, le piccole creature oggi note come Ricci batuffolosi erano anch'essi esseri ostili e taglienti. Tuttavia, nessuno studioso è mai riuscito davvero a scovare i giganteschi Ricci batuffolosi descritti nei racconti della tradizione. Forse perché questi esseri primordiali possedevano la capacità di mutare forma.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

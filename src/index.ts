@@ -25,6 +25,12 @@ import type { Monster } from './types/monster';
 import type { Geography } from './types/geography';
 import type { Domain } from './types/domain';
 import { WeaponEnhancementMaterial } from './types/weapon_enhancement_material';
+import type { Namecard } from './types/namecard';
+import type { Book } from './types/book';
+import type { Quest } from './types/quest';
+import type { FurnishingSet } from './types/furnishing_set';
+import { sharedCurves, sharedArtifacts, sharedUpgrade } from './shared';
+import type { SharedCurves, SharedArtifacts, SharedUpgrade } from './types/shared';
 import { languages, type Languages } from './types/language';
 import type { Folders } from './types/folders';
 import type { Options, QueryOpts } from './types/options';
@@ -66,6 +72,13 @@ export type {
   Fish,
   FishingRod,
   Furnishing,
+  FurnishingSet,
+  Namecard,
+  Book,
+  Quest,
+  SharedCurves,
+  SharedArtifacts,
+  SharedUpgrade,
   TcgCharacter,
   TcgAction,
   TcgMonster,
@@ -124,7 +137,7 @@ export default class GenshinData {
    * @returns The current game version. 
    */
   getGameVersion(): string {
-    return '7.1';
+    return '7.2';
   }
 
   private async findByFolder<T>(
@@ -424,6 +437,65 @@ export default class GenshinData {
    */
   async monsters(query?: QueryOpts<Monster>): Promise<Monster[]> {
     return this.findByFolder('monsters', query);
+  }
+
+  /**
+   * Gets a list of namecards (yatta-backed; no dump source exists).
+   * @param query The query options.
+   * @returns A list of namecards.
+   */
+  async namecards(query?: QueryOpts<Namecard>): Promise<Namecard[]> {
+    return this.findByFolder('namecards', query);
+  }
+
+  /**
+   * Gets the collectible archive books with their volumes.
+   * @param query The query options.
+   * @returns A list of books.
+   */
+  async books(query?: QueryOpts<Book>): Promise<Book[]> {
+    return this.findByFolder('books', query);
+  }
+
+  /**
+   * Gets the journal-visible quest chapters (Travel Log) with their sub-quests and rewards.
+   * Dialogue trees are not included.
+   * @param query The query options.
+   * @returns A list of quest chapters.
+   */
+  async quests(query?: QueryOpts<Quest>): Promise<Quest[]> {
+    return this.findByFolder('quests', query);
+  }
+
+  /**
+   * Gets the Serenitea Pot furnishing sets with their furniture membership.
+   * @param query The query options.
+   * @returns A list of furnishing sets.
+   */
+  async furnishingSets(query?: QueryOpts<FurnishingSet>): Promise<FurnishingSet[]> {
+    return this.findByFolder('furnishing_sets', query);
+  }
+
+  /**
+   * Language-neutral level-up curves (avatar/weapon/monster growth curves per level, verbatim
+   * from the dump). Combine with a character's `stats` block or a monster's `stats.base` +
+   * `stats.curve` to compute HP/ATK/DEF at any level.
+   */
+  curves(): SharedCurves {
+    return sharedCurves;
+  }
+
+  /** Language-neutral artifact tables: main-stat values per level, substat rolls, set metadata. */
+  artifactTables(): SharedArtifacts {
+    return sharedArtifacts;
+  }
+
+  /**
+   * Distinct upgrade materials per character/weapon (id + rarity). This is a checklist of
+   * required materials, NOT quantities.
+   */
+  upgradeMaterials(): SharedUpgrade {
+    return sharedUpgrade;
   }
 
   /**

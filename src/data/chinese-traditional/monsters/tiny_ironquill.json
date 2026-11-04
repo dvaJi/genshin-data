@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "走獸",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "一度被冰封，因而留有古代血脈的軟蝟獸。\n就像被寒風颳去稜角的冰雪也曾有輪廓鮮明的時候，現在被稱為軟蝟獸的小動物從前也有相當堅硬和尖銳的時期。不過學者們從來沒有真正找到過傳說故事裡提及的巨大軟蝟獸存在的證據，或許是因為太古的軟蝟獸有著來回變幻的能力。",
+  "description": "一度被冰封，因而留有古代血脈的軟蝟獸。\\n就像被寒風颳去稜角的冰雪也曾有輪廓鮮明的時候，現在被稱為軟蝟獸的小動物從前也有相當堅硬和尖銳的時期。不過學者們從來沒有真正找到過傳說故事裡提及的巨大軟蝟獸存在的證據，或許是因為太古的軟蝟獸有著來回變幻的能力。",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

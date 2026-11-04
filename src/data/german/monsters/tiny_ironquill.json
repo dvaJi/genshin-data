@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Landgänger",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Ein Weichigel, der einst im Eis eingeschlossen war und daher auf eine uralte Blutlinie zurückschaut.\nSo wie die einst klaren Konturen von Eis und Schnee von den eisigen Winden abgetragen wurden, so besaßen auch die possierlichen Tierchen, die heutzutage als Weichigel bekannt sind, durchaus raue, ja sogar scharfe Züge. Bislang ist es jedoch keinem Gelehrten gelungen, die riesigen Weichigel, von denen in traditionellen Erzählungen die Rede ist, tatsächlich zu sichten. Möglicherweise geht dies auf ihre einstige Fähigkeit zurück, ihre Gestalt nach Belieben anzupassen.",
+  "description": "Ein Weichigel, der einst im Eis eingeschlossen war und daher auf eine uralte Blutlinie zurückschaut.\\nSo wie die einst klaren Konturen von Eis und Schnee von den eisigen Winden abgetragen wurden, so besaßen auch die possierlichen Tierchen, die heutzutage als Weichigel bekannt sind, durchaus raue, ja sogar scharfe Züge. Bislang ist es jedoch keinem Gelehrten gelungen, die riesigen Weichigel, von denen in traditionellen Erzählungen die Rede ist, tatsächlich zu sichten. Möglicherweise geht dies auf ihre einstige Fähigkeit zurück, ihre Gestalt nach Belieben anzupassen.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

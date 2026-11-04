@@ -1,19 +1,37 @@
 {
   "_id": 28021004,
   "id": "shaleshell",
-  "monsterId": 28021004,
+  "monsterId": 28021005,
   "name": "Schieferschildkröte",
   "specialNames": [],
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Landgänger",
   "filename_icon": "UI_AnimalIcon_Tortoise_04",
-  "description": "Ein reptilienartiges Wesen mit dickem Panzer, das in den Bergen und Bergwerksschächten sein Unwesen treibt.\nSie sammeln bewusst Steine auf ihrem Panzer an, nicht nur, um eben jenen widerstandsfähiger zu machen, sondern auch, um eine imposante Erscheinung zu schaffen, mit der sie potenzielle Angreifer abschrecken können. Diese Steine sind jedoch letztlich kein Teil ihres Körpers, und sie sind dafür bekannt, dass einige ihrer Artgenossen dermaßen viele Steine aufhäufen, dass sie schließlich kaum noch vom Fleck kommen. Selber Schuld, würde ich sagen.",
+  "description": "Ein reptilienartiges Wesen mit dickem Panzer, das in den Bergen und Bergwerksschächten sein Unwesen treibt.\\nSie sammeln bewusst Steine auf ihrem Panzer an, nicht nur, um eben jenen widerstandsfähiger zu machen, sondern auch, um eine imposante Erscheinung zu schaffen, mit der sie potenzielle Angreifer abschrecken können. Diese Steine sind jedoch letztlich kein Teil ihres Körpers, und sie sind dafür bekannt, dass einige ihrer Artgenossen dermaßen viele Steine aufhäufen, dass sie schließlich kaum noch vom Fleck kommen. Selber Schuld, würde ich sagen.",
+  "budget": 5,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 10,
+      "pyro": 10,
+      "dendro": 10,
+      "hydro": 10,
+      "geo": 10,
+      "anemo": 10,
+      "cryo": 10,
+      "electro": 10
+    },
+    "base": {
+      "hp": 13.584,
+      "attack": 25.12,
+      "defense": 500
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_2",
+      "attack": "GROW_CURVE_ATTACK_2",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

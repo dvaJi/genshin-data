@@ -11,6 +11,7 @@ export interface Character {
     gender:           Element;
     release:          number;
     substat:          string;
+    stats:            Stats;
     affiliation:      string;
     region:           Element;
     rarity:           number;
@@ -104,6 +105,39 @@ export interface Skill {
 export interface Attribute {
     label:  string;
     values: string[];
+}
+
+export interface Stats {
+    base:        Base;
+    crit_rate:   number;
+    crit_damage: number;
+    curves:      Curves;
+    promotion:   Promotion[];
+}
+
+export interface Base {
+    hp:      number;
+    attack:  number;
+    defense: number;
+}
+
+export interface Curves {
+    hp:      string;
+    attack:  string;
+    defense: string;
+}
+
+export interface Promotion {
+    level:       number;
+    hp:          number;
+    attack:      number;
+    defense:     number;
+    specialized: Specialized;
+}
+
+export interface Specialized {
+    prop_type: string;
+    value:     number;
 }
 
 export interface TalentMaterial {

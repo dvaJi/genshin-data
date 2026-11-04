@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Canavarlar",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Bir zamanlar buza mühürlenmiş, bu yüzden de kadim bir soyla bağları olan bir Tüylü Kirpi.\nDondurucu rüzgarların kesip biçtiği buz ve karın nasıl keskin hatları varsa, günümüzde Tüylü Kirpi olarak bilinen bu küçük hayvanlar da eskiden öyle sert ve keskin canlılardı. Ancak hiçbir alim, eski masallarda anlatılan o devasa Tüylü Kirpileri gerçekten bulmayı başaramadı. Belki de bunun sebebi, bu ilkel varlıkların şekil değiştirme yeteneğine sahip olmalarıdır.",
+  "description": "Bir zamanlar buza mühürlenmiş, bu yüzden de kadim bir soyla bağları olan bir Tüylü Kirpi.\\nDondurucu rüzgarların kesip biçtiği buz ve karın nasıl keskin hatları varsa, günümüzde Tüylü Kirpi olarak bilinen bu küçük hayvanlar da eskiden öyle sert ve keskin canlılardı. Ancak hiçbir alim, eski masallarda anlatılan o devasa Tüylü Kirpileri gerçekten bulmayı başaramadı. Belki de bunun sebebi, bu ilkel varlıkların şekil değiştirme yeteneğine sahip olmalarıdır.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

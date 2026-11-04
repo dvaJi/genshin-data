@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animais",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Um Porco Fofo que estava selado no gelo, pertencente a uma linhagem antiga.\nAssim como o gelo e a neve foram fatiados pelos ventos frígidos, outrora tiveram contornos frescos; os animais pequenos agora conhecidos como Porcos Fofos também já foram duros e afiados. Contudo, nenhum pesquisador jamais conseguiu realmente descobrir os Porcos Fofos gigantes descritos nos contos tradicionais. Isso pode ser pela habilidade de transformação desses seres primitivos.",
+  "description": "Um Porco Fofo que estava selado no gelo, pertencente a uma linhagem antiga.\\nAssim como o gelo e a neve foram fatiados pelos ventos frígidos, outrora tiveram contornos frescos; os animais pequenos agora conhecidos como Porcos Fofos também já foram duros e afiados. Contudo, nenhum pesquisador jamais conseguiu realmente descobrir os Porcos Fofos gigantes descritos nos contos tradicionais. Isso pode ser pela habilidade de transformação desses seres primitivos.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

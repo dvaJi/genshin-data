@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "짐승",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "얼음에 갇혀 고대의 혈통을 간직한 말랑 고슴도치.\n바람에 깎인 눈얼음도 본래 뾰족했듯, 말랑 고슴도치도 고대에는 단단하고 뾰족했다. 하지만 전설 속 거대한 개체의 흔적은 아직 발견되지 않았다. 어쩌면 태고의 고슴도치가 자유자재로 모습을 바꿀 수 있었기 때문일지도 모른다",
+  "description": "얼음에 갇혀 고대의 혈통을 간직한 말랑 고슴도치.\\n바람에 깎인 눈얼음도 본래 뾰족했듯, 말랑 고슴도치도 고대에는 단단하고 뾰족했다. 하지만 전설 속 거대한 개체의 흔적은 아직 발견되지 않았다. 어쩌면 태고의 고슴도치가 자유자재로 모습을 바꿀 수 있었기 때문일지도 모른다",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

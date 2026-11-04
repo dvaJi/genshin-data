@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animaux terrestres",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Un mouflisson jadis emprisonné dans la glace, et donc issu d'une lignée ancestrale.\nDe même que la glace et la neige érodées par les vents glacials arboraient jadis des contours nets, les petits animaux aujourd'hui connus sous le nom de mouflissons étaient eux aussi autrefois des créatures rudes et acérées. Pourtant, aucun érudit n'a jamais réussi à découvrir les mouflissons géants dont parlent les contes traditionnels. Cela pourrait s'expliquer par le fait que ces êtres primordiaux possédaient une capacité de métamorphose.",
+  "description": "Un mouflisson jadis emprisonné dans la glace, et donc issu d'une lignée ancestrale.\\nDe même que la glace et la neige érodées par les vents glacials arboraient jadis des contours nets, les petits animaux aujourd'hui connus sous le nom de mouflissons étaient eux aussi autrefois des créatures rudes et acérées. Pourtant, aucun érudit n'a jamais réussi à découvrir les mouflissons géants dont parlent les contes traditionnels. Cela pourrait s'expliquer par le fait que ces êtres primordiaux possédaient une capacité de métamorphose.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

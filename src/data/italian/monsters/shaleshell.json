@@ -1,19 +1,37 @@
 {
   "_id": 28021004,
   "id": "shaleshell",
-  "monsterId": 28021004,
+  "monsterId": 28021005,
   "name": "Scistuggine",
   "specialNames": [],
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animali terrestri",
   "filename_icon": "UI_AnimalIcon_Tortoise_04",
-  "description": "Un rettile dal guscio coriaceo, che dimora nelle montagne e nei pozzi minerari.\nLe Scistuggini accumulano deliberatamente rocce sulla loro corazza, non solo per rendere il guscio più resistente, ma anche per creare una sagoma gigantesca con cui spaventare i potenziali aggressori. Le rocce, tuttavia, non fanno parte del loro corpo, e molti esemplari sono noti per averne ammassate così tante da non riuscire più a muoversi. Lo si potrebbe definire un fardello autoimposto.",
+  "description": "Un rettile dal guscio coriaceo, che dimora nelle montagne e nei pozzi minerari.\\nLe Scistuggini accumulano deliberatamente rocce sulla loro corazza, non solo per rendere il guscio più resistente, ma anche per creare una sagoma gigantesca con cui spaventare i potenziali aggressori. Le rocce, tuttavia, non fanno parte del loro corpo, e molti esemplari sono noti per averne ammassate così tante da non riuscire più a muoversi. Lo si potrebbe definire un fardello autoimposto.",
+  "budget": 5,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 10,
+      "pyro": 10,
+      "dendro": 10,
+      "hydro": 10,
+      "geo": 10,
+      "anemo": 10,
+      "cryo": 10,
+      "electro": 10
+    },
+    "base": {
+      "hp": 13.584,
+      "attack": 25.12,
+      "defense": 500
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_2",
+      "attack": "GROW_CURVE_ATTACK_2",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

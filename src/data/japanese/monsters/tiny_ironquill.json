@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "獣類",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "かつて氷に閉ざされたことで、古代の血脈を留めることになったモコモコネズミ。\n寒風に角を削られた氷雪にも、輪郭のはっきりした頃があったように、今モコモコネズミと呼ばれる小動物にも、かつてはかなり硬く鋭かった時期があった。ただ、伝説に語られる巨大なモコモコネズミが実在した証拠は、学者たちも未だ見つけられていない。おそらく、太古のモコモコネズミには姿を自在に変える能力があったからだろう。",
+  "description": "かつて氷に閉ざされたことで、古代の血脈を留めることになったモコモコネズミ。\\n寒風に角を削られた氷雪にも、輪郭のはっきりした頃があったように、今モコモコネズミと呼ばれる小動物にも、かつてはかなり硬く鋭かった時期があった。ただ、伝説に語られる巨大なモコモコネズミが実在した証拠は、学者たちも未だ見つけられていない。おそらく、太古のモコモコネズミには姿を自在に変える能力があったからだろう。",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

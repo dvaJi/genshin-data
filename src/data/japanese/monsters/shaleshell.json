@@ -1,19 +1,37 @@
 {
   "_id": 28021004,
   "id": "shaleshell",
-  "monsterId": 28021004,
+  "monsterId": 28021005,
   "name": "シェールガメ",
   "specialNames": [],
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "獣類",
   "filename_icon": "UI_AnimalIcon_Tortoise_04",
-  "description": "山体や鉱洞の中に生息する、分厚い甲殻を持った爬虫類。\n自らの甲殻の上に意識的に岩石を積み重ね、甲殻をより強固にするだけでなく、大げさなシルエットを作り出して外敵を威嚇し退ける。だが、岩塊は所詮自身の一部ではない。多くの頁岩亀が岩塊を溜め込みすぎたせいで動けなくなっており、これも一種の自業自得と言えるかもしれない。",
+  "description": "山体や鉱洞の中に生息する、分厚い甲殻を持った爬虫類。\\n自らの甲殻の上に意識的に岩石を積み重ね、甲殻をより強固にするだけでなく、大げさなシルエットを作り出して外敵を威嚇し退ける。だが、岩塊は所詮自身の一部ではない。多くの頁岩亀が岩塊を溜め込みすぎたせいで動けなくなっており、これも一種の自業自得と言えるかもしれない。",
+  "budget": 5,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 10,
+      "pyro": 10,
+      "dendro": 10,
+      "hydro": 10,
+      "geo": 10,
+      "anemo": 10,
+      "cryo": 10,
+      "electro": 10
+    },
+    "base": {
+      "hp": 13.584,
+      "attack": 25.12,
+      "defense": 500
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_2",
+      "attack": "GROW_CURVE_ATTACK_2",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

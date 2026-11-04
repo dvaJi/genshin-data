@@ -10,10 +10,14 @@ const METHODS = [
   'materials',
   'food',
   'furnishings',
+  'furnishingSets',
   'ingredients',
   'jewelsMaterials',
   'localMaterials',
+  'namecards',
   'potions',
+  'quests',
+  'books',
   'talentLvlUpMaterials',
   'tcgActions',
   'tcgCharacters',
@@ -22,7 +26,8 @@ const METHODS = [
   'weaponSecondaryMaterials',
   'domainsList',
   'weaponSkins',
-  'domains',
+  // NOTE: `domains` is deliberately NOT here — it returns a single DomainsJSON object, not an
+  // array, and compareData maps over it (that crash is why this entry was removed).
 ];
 
 const data = languages.reduce((obj, key) => {

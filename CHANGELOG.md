@@ -1,3 +1,21 @@
+## [0.65.0](https://github.com/dvaJi/genshin-data/compare/0.64.0...0.65.0) (2026-11-04)
+
+### Features
+
+- new per-language categories: **namecards** (298, yatta-backed — no dump source exists),
+  **books** (archive books with volumes and localized text), **quests** (Travel Log chapters with
+  sub-quests, descriptions and rewards; dialogue trees deliberately excluded), **furnishing sets**
+  (Serenitea Pot suits with furniture membership)
+- monsters/ now includes the codex "living beings" (birds, beasts, fish, critters — +225 entries)
+- characters/ gained a machine-friendly `stats` block: raw base HP/ATK/DEF, crit rate/damage,
+  growth-curve ids and cumulative promotion bonuses (for damage calculators)
+- language-neutral tables in `src/shared/` + new instance methods: `curves()` (avatar/weapon/
+  monster growth curves per level), `artifactTables()` (main-stat values per level, substat rolls,
+  set metadata) and `upgradeMaterials()` (distinct required materials + rarity per character/
+  weapon — a checklist, not quantities)
+- new loaders: `namecards()`, `books()`, `quests()`, `furnishingSets()`
+- `getGameVersion()` bumped to 7.2
+
 ## [0.64.0](https://github.com/dvaJi/genshin-data/compare/0.63.2...0.64.0) (2026-11-02)
 
 ### Features

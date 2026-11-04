@@ -1,5 +1,5 @@
 {
-  "version": "0.64.0",
+  "version": "0.65.0",
   "license": "MIT",
   "type": "module",
   "exports": {
@@ -19,7 +19,7 @@
   },
   "scripts": {
     "clean:dist": "rimraf dist/",
-    "build:types": "tsc src/index.ts --declarationDir dist/ --lib esnext --emitDeclarationOnly --declaration",
+    "build:types": "tsc --project tsconfig.json --declarationDir dist/ --emitDeclarationOnly --declaration",
     "build:lib": "vite build",
     "build": "pnpm clean:dist && pnpm build:lib && pnpm build:types",
     "generate": "node ./scripts/generate.js && node ./scripts/generate-typings.mjs",

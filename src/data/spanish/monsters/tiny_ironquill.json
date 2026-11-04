@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animales terrestres",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "Un suaverizo que porta un antiguo linaje tras haber permanecido congelado durante largo tiempo.\nAl igual que la nieve y el hielo erosionados por el gélido viento alguna vez tuvieron unos contornos bien definidos, este pequeño animal conocido hoy como “suaverizo” también tuvo una época en la que era bastante duro y puntiagudo. Sin embargo, los estudiosos nunca han encontrado pruebas reales de la existencia de los enormes suaverizos que se mencionan en las historias legendarias. Quizás se deba a que los suaverizos de tiempos remotos poseían la capacidad de cambiar de forma según deseasen.",
+  "description": "Un suaverizo que porta un antiguo linaje tras haber permanecido congelado durante largo tiempo.\\nAl igual que la nieve y el hielo erosionados por el gélido viento alguna vez tuvieron unos contornos bien definidos, este pequeño animal conocido hoy como “suaverizo” también tuvo una época en la que era bastante duro y puntiagudo. Sin embargo, los estudiosos nunca han encontrado pruebas reales de la existencia de los enormes suaverizos que se mencionan en las historias legendarias. Quizás se deba a que los suaverizos de tiempos remotos poseían la capacidad de cambiar de forma según deseasen.",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

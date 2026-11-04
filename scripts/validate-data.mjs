@@ -118,6 +118,10 @@ for (const lang of LANGS) {
       if (json && typeof json.name === 'string' && json.name.trim() === '' && !capped('unresolved')) {
         add('unresolved', `empty localized name for "${json.id}" (no "${lang}" textmap entry)`, full);
       }
+      // Quests carry their display text in chapter_title; same advisory rule.
+      if (json && typeof json.chapter_title === 'string' && json.chapter_title.trim() === '' && !capped('unresolved')) {
+        add('unresolved', `empty localized chapter_title for "${json.id}" (no "${lang}" textmap entry)`, full);
+      }
 
       // 2. filename must equal the id (loader does findByFolder -> readdir -> id lookup)
       if (json && typeof json.id === 'string' && json.id) {
@@ -209,6 +213,61 @@ if (!onlyLang && LANGS.length > 1) {
         add('reference', `${dangling.size} ${kind} rotation ids not present in ${folder}/ (e.g. ${list.join(', ')})`, root);
       }
     }
+  }
+}
+
+// --- 6. shared (language-neutral) tables -------------------------------------
+
+{
+  const sharedDir = path.join(ROOT, 'src', 'shared');
+  const expected = ['curves.json', 'artifacts.json', 'upgrade.json'];
+
+  for (const name of expected) {
+    const full = path.join(sharedDir, name);
+    if (!fs.existsSync(full)) {
+      add('io', `missing shared table "${name}" (run format-genshindata's sync-data.mjs)`, full);
+      continue;
+    }
+    let json;
+    try {
+      json = JSON.parse(fs.readFileSync(full, 'utf8'));
+    } catch (err) {
+      if (!capped('io')) add('io', `invalid JSON — ${err.message}`, full);
+      continue;
+    }
+
+    if (name === 'curves.json') {
+      for (const kind of ['avatar', 'weapon', 'monster']) {
+        const rows = json[kind];
+        if (!Array.isArray(rows) || rows.length === 0) {
+          if (!capped('schema')) add('schema', `curves.${kind} must be a non-empty array`, full);
+        }
+      }
+    }
+
+    if (name === 'artifacts.json') {
+      for (const key of ['level', 'mainProp', 'affix', 'affixNormalizedParam', 'sets']) {
+        if (!Array.isArray(json[key]) || json[key].length === 0) {
+          if (!capped('schema')) add('schema', `artifacts.${key} must be a non-empty array`, full);
+        }
+      }
+      // Every substat roll must name its propType.
+      const unnamed = (json.affix ?? []).filter((r) => !r.propType).length;
+      if (unnamed && !capped('schema')) add('schema', `${unnamed} affix rows without propType`, full);
+    }
+
+    if (name === 'upgrade.json') {
+      for (const section of ['avatar', 'weapon']) {
+        const map = json[section];
+        if (!map || typeof map !== 'object' || Object.keys(map).length === 0) {
+          if (!capped('schema')) add('schema', `upgrade.${section} must be a non-empty object`, full);
+        }
+      }
+    }
+  }
+
+  if (!fs.existsSync(sharedDir)) {
+    add('io', 'src/shared/ is missing entirely (run format-genshindata sync-data.mjs)', sharedDir);
   }
 }
 

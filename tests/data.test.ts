@@ -50,3 +50,24 @@ test('All files are equal', async () => {
     });
   });
 });
+
+test('Shared (language-neutral) tables are present and shaped', async () => {
+  const curves = (await import('../src/shared/curves.json')).default;
+  const artifacts = (await import('../src/shared/artifacts.json')).default;
+  const upgrade = (await import('../src/shared/upgrade.json')).default;
+
+  for (const kind of ['avatar', 'weapon', 'monster']) {
+    expect(Array.isArray(curves[kind])).toBe(true);
+    expect(curves[kind].length).toBeGreaterThan(0);
+    expect(curves[kind][0].curveInfos.length).toBeGreaterThan(0);
+  }
+  for (const key of ['level', 'mainProp', 'affix', 'affixNormalizedParam', 'sets']) {
+    expect(Array.isArray(artifacts[key])).toBe(true);
+    expect(artifacts[key].length).toBeGreaterThan(0);
+  }
+  expect(Object.keys(upgrade.avatar).length).toBeGreaterThan(100);
+  expect(Object.keys(upgrade.weapon).length).toBeGreaterThan(200);
+  // Values are rarities, not quantities (see docs in the generator repo).
+  const first = upgrade.avatar['10000002'];
+  expect(first.every((m) => typeof m.id === 'number' && typeof m.rarity === 'number')).toBe(true);
+});

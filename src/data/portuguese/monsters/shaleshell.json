@@ -1,19 +1,37 @@
 {
   "_id": 28021004,
   "id": "shaleshell",
-  "monsterId": 28021004,
+  "monsterId": 28021005,
   "name": "Tartaruga de Xisto",
   "specialNames": [],
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Animais",
   "filename_icon": "UI_AnimalIcon_Tortoise_04",
-  "description": "Uma criatura reptiliana de casco grosso que habita montanhas e poços de mina.\nTartarugas de Xisto acumulam rochas deliberadamente em suas carapaças, não apenas para tornar seus cascos mais resistentes, mas também para criar uma silhueta exagerada para assustar possíveis atacantes. Rochas, contudo, não fazem parte dos corpos delas e sabe-se que muitas Tartarugas de Xisto empilham tantas rochas que não conseguem mais se mexer. Talvez alguém diga que esse é um fardo que elas mesmas criaram.",
+  "description": "Uma criatura reptiliana de casco grosso que habita montanhas e poços de mina.\\nTartarugas de Xisto acumulam rochas deliberadamente em suas carapaças, não apenas para tornar seus cascos mais resistentes, mas também para criar uma silhueta exagerada para assustar possíveis atacantes. Rochas, contudo, não fazem parte dos corpos delas e sabe-se que muitas Tartarugas de Xisto empilham tantas rochas que não conseguem mais se mexer. Talvez alguém diga que esse é um fardo que elas mesmas criaram.",
+  "budget": 5,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 10,
+      "pyro": 10,
+      "dendro": 10,
+      "hydro": 10,
+      "geo": 10,
+      "anemo": 10,
+      "cryo": 10,
+      "electro": 10
+    },
+    "base": {
+      "hp": 13.584,
+      "attack": 25.12,
+      "defense": 500
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_2",
+      "attack": "GROW_CURVE_ATTACK_2",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

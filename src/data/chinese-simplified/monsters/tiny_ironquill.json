@@ -7,13 +7,30 @@
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "走兽",
   "filename_icon": "UI_AnimalIcon_Hedgehog_02",
-  "description": "一度被冰封，因而留有古代血脉的软猬兽。\n就像被寒风刮去棱角的冰雪也曾有轮廓鲜明的时候，现在被称为软猬兽的小动物从前也有相当坚硬和尖锐的时期。不过学者们从来没有真正找到过传说故事里提及的巨大软猬兽存在的证据，或许是因为太古的软猬兽有着来回变幻的能力。",
+  "description": "一度被冰封，因而留有古代血脉的软猬兽。\\n就像被寒风刮去棱角的冰雪也曾有轮廓鲜明的时候，现在被称为软猬兽的小动物从前也有相当坚硬和尖锐的时期。不过学者们从来没有真正找到过传说故事里提及的巨大软猬兽存在的证据，或许是因为太古的软猬兽有着来回变幻的能力。",
+  "budget": 8,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 0,
+      "pyro": 0,
+      "dendro": 0,
+      "hydro": 0,
+      "geo": 0,
+      "anemo": 0,
+      "cryo": 0,
+      "electro": 0
+    },
+    "base": {
+      "hp": 9999,
+      "attack": 0.51
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_LITTLEMONSTER",
+      "attack": "GROW_CURVE_ATTACK",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }

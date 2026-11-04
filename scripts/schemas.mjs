@@ -137,6 +137,25 @@ const character = z.object({
   voices: z.array(z.object({ id: z.string(), type: z.number(), title: optStr, text: optStr })).optional(),
   // Named-effect tooltips ({LINK#N<id>} targets); absent on kits without effect links.
   effects: z.record(z.string(), z.object({ name: optStr, description: optStr, color: optStr })).optional(),
+  // Raw calculator stats added by format-genshindata (base values, growth curves, cumulative
+  // promotion bonuses). `specialized` is absent on phases that grant no special stat.
+  stats: z
+    .object({
+      base: z.object({ hp: z.number(), attack: z.number(), defense: z.number() }),
+      crit_rate: z.number(),
+      crit_damage: z.number(),
+      curves: z.object({ hp: optStr, attack: optStr, defense: optStr }),
+      promotion: z.array(
+        z.object({
+          level: z.number(),
+          hp: z.number(),
+          attack: z.number(),
+          defense: z.number(),
+          specialized: z.object({ prop_type: z.string(), value: z.number() }).optional(),
+        })
+      ),
+    })
+    .optional(),
 });
 
 // --- weapons ----------------------------------------------------------------
@@ -399,6 +418,83 @@ const commonMaterial = material;
 const elementalStoneMaterial = material;
 const weaponSecondaryMaterial = material;
 
+// --- yatta-backed categories (see format-genshindata docs/yatta-cache.md) --------------------
+
+/** Namecard: no dump table exists; text comes from yatta (all 15 languages). */
+const namecard = z.object({
+  ...named,
+  type: optStr,
+  rarity: z.number().nullable(),
+  icon: optStr,
+  description: optStr,
+  description_special: optStr,
+  source: optStr,
+});
+
+/** Archive book with localized volumes (volume text comes from the dump's MATERIAL desc). */
+const book = z.object({
+  ...named,
+  rarity: z.number().nullable(),
+  icon: optStr,
+  // A book with no volumes would be a broken cache grouping — every yatta book carries >= 1.
+  volumes: z
+    .array(
+      z.object({
+        _id: numId,
+        name: z.string(),
+        description: z.string(),
+        storyId: z.string().optional(),
+      })
+    )
+    .min(1),
+});
+
+/** Quest story (sub-quest) with its completion rewards, as shown by the in-game Travel Log. */
+const questReward = z.object({
+  _id: numId,
+  id: slug.optional(),
+  name: optStr,
+  count: z.number(),
+  rank: z.number().nullable().optional(),
+});
+const questStory = z.object({
+  _id: numId,
+  title: z.string(),
+  description: z.string(),
+  rewards: z.array(questReward),
+});
+const quest = z.object({
+  // Quests have no `name`: the display field is `chapter_title` (slug ids still come from EN).
+  _id: numId,
+  id: slug,
+  type: z.enum(['aq', 'wq', 'lq', 'iq', 'eq']).nullable(),
+  chapter_num: z.string().nullable(),
+  // The slug comes from the EN title; the localized title may be an upstream translation gap
+  // (empty string, advisory `unresolved` — same convention as materials).
+  chapter_title: z.string(),
+  chapter_icon: z.string().nullable(),
+  chapter_image_title: z.string().nullable(),
+  chapter_count: z.number().int().nonnegative(),
+  stories: z.array(questStory).min(1),
+});
+
+/** Serenitea Pot furnishing set; item ids reference furnishing/ slugs. */
+const furnishingSetItem = z.object({
+  _id: numId,
+  id: slug.nullable(),
+  name: z.string().nullable(),
+  count: z.number(),
+  rarity: z.number().nullable().optional(),
+});
+const furnishingSet = z.object({
+  ...named,
+  description: optStr,
+  icon: optStr,
+  category: z.enum(['indoor', 'outdoor']).nullable(),
+  type: z.enum(['set', 'gift']).nullable(),
+  items: z.array(furnishingSetItem),
+});
+
 // `domains.json` — the rotation index. Its `ids` MUST reference ids that exist.
 const domainsJson = z.object({
   characters: z.array(
@@ -438,6 +534,10 @@ export const FOLDER_SCHEMAS = {
   weapon_secondary_materials: weaponSecondaryMaterial,
   weapon_skins: weaponSkin,
   weapons: weapon,
+  namecards: namecard,
+  books: book,
+  quests: quest,
+  furnishing_sets: furnishingSet,
 };
 
 export const schemas = {

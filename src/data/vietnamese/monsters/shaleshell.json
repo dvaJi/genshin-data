@@ -1,19 +1,37 @@
 {
   "_id": 28021004,
   "id": "shaleshell",
-  "monsterId": 28021004,
+  "monsterId": 28021005,
   "name": "Rùa Phiến Đá",
   "specialNames": [],
   "rewardPreview": [],
   "monsterType": "MONSTER_ORDINARY",
   "enemyType": "COMMON",
-  "categoryType": "CODEX_SUBTYPE_BEAST",
+  "categoryType": "CODEX_SUBTYPE_ANIMAL",
   "categoryText": "Thú",
   "filename_icon": "UI_AnimalIcon_Tortoise_04",
-  "description": "Loài bò sát có lớp mai dày, sinh sống trong núi hoặc hầm mỏ.\nChúng sẽ chủ động tích tụ đá trên mai của mình, không chỉ giúp mai thêm kiên cố mà còn tạo ra hình bóng đồ sộ hòng đe dọa những kẻ xâm phạm. Nhưng xét cho cùng, những khối đá đó không thuộc về cơ thể chúng. Không ít Rùa Phiến Đá vì tích tụ quá nhiều đá mà không thể di chuyển, có lẽ đây cũng là một kiểu tự chuốc khổ vào thân.",
+  "description": "Loài bò sát có lớp mai dày, sinh sống trong núi hoặc hầm mỏ.\\nChúng sẽ chủ động tích tụ đá trên mai của mình, không chỉ giúp mai thêm kiên cố mà còn tạo ra hình bóng đồ sộ hòng đe dọa những kẻ xâm phạm. Nhưng xét cho cùng, những khối đá đó không thuộc về cơ thể chúng. Không ít Rùa Phiến Đá vì tích tụ quá nhiều đá mà không thể di chuyển, có lẽ đây cũng là một kiểu tự chuốc khổ vào thân.",
+  "budget": 5,
   "stats": {
-    "resistance": {},
-    "base": {},
-    "curve": {}
+    "resistance": {
+      "physical": 10,
+      "pyro": 10,
+      "dendro": 10,
+      "hydro": 10,
+      "geo": 10,
+      "anemo": 10,
+      "cryo": 10,
+      "electro": 10
+    },
+    "base": {
+      "hp": 13.584,
+      "attack": 25.12,
+      "defense": 500
+    },
+    "curve": {
+      "hp": "GROW_CURVE_HP_2",
+      "attack": "GROW_CURVE_ATTACK_2",
+      "defense": "GROW_CURVE_DEFENSE"
+    }
   }
 }
