@@ -1,3 +1,10 @@
+## [0.65.1](https://github.com/dvaJi/genshin-data/compare/0.65.0...0.65.1) (2026-11-04)
+
+### Fixes
+
+- shared tables (`curves()`/`artifactTables()`/`upgradeMaterials()`) no longer leak a phantom
+  `default` key from the JSON module namespace import — they now return only the data keys
+
 ## [0.65.0](https://github.com/dvaJi/genshin-data/compare/0.64.0...0.65.0) (2026-11-04)
 
 ### Features
