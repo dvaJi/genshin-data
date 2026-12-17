@@ -13,5 +13,4 @@ export interface Volume {
     _id:         number;
     name:        string;
     description: string;
-    storyId:     string;
 }

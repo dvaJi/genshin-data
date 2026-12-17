@@ -340,7 +340,7 @@
           ]
         },
         {
-          "label": "차지 스킬 피해",
+          "label": "홀드 스킬 피해",
           "values": [
             "129.6%",
             "139.3%",
@@ -581,7 +581,7 @@
     {
       "_id": 1361,
       "id": "the_observer_seeking_what_is_missing",
-      "name": "빈자리를 추적하는 관측자",
+      "name": "공백을 추적하는 관측자",
       "description": "<span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360001\">융합 비콘</link></span>의 보유 상한이 5개로 증가한다. 원소전투 스킬 <span style=\"color:#FFD780FF\">법칙·변수 탐지</span> 발동 시, 추가로 1개의 <span style=\"color:#FFD780FF\">융합 비콘</span>을 생성한다.<br/><span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360002\">탐지 융합로</link></span> 존재 기간 동안, 현재 필드 위에 있는 파티 내 자신의 캐릭터의 치명타 피해가 40% 증가한다.<br/>또한, <span style=\"color:#FFD780FF\">융합 비콘</span> 생성 시, 미탸 자신의 원소 에너지를 10pt 회복한다. 해당 효과는 8초마다 최대 1회 발동된다",
       "level": 1
     },
@@ -617,7 +617,7 @@
       "_id": 1366,
       "id": "elemental_transition_at_the_gate_of_reason",
       "name": "원소 전이와 이치의 문",
-      "description": "<span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360002\">탐지 융합로</link></span>가 강화된다. 생성한 <span style=\"color:#FFD780FF\">탐지 융합로</span>가:<br/>·안정: <span style=\"color:#FFD780FF\">탐지 융합로</span>가 기존의 115%에 해당하는 피해를 준다.<br/>·과열: <span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360001\">융합 비콘</link></span>을 소모할 때, 34%의 확률로 새로운 <span style=\"color:#FFD780FF\">융합 비콘</span>을 1개 생성한다.<br/>또한, 주변에 있는 파티 내 모든 캐릭터가 주는 별 초전도 반응 피해가 20% <span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11190007\">승격</link></span>된다",
+      "description": "<span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360002\">탐지 융합로</link></span>가 강화된다. 생성한 <span style=\"color:#FFD780FF\">탐지 융합로</span>가:<br/>·안정: <span style=\"color:#FFD780FF\">탐지 융합로</span>가 기존의 115%에 해당하는 피해를 준다.<br/>·과열: <span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11360001\">융합 비콘</link></span> 소모 시, 34%의 확률로 새로운 <span style=\"color:#FFD780FF\">융합 비콘</span>을 1개 생성한다.<br/>또한, 주변에 있는 파티 내 모든 캐릭터가 주는 별 초전도 반응 피해가 20% <span style=\"color:#FFD780FF\"><link kind=\"effect\" id=\"11190007\">승격</link></span>된다",
       "level": 6
     }
   ],
@@ -1673,7 +1673,7 @@
       "id": "200002",
       "type": 2,
       "title": "원소폭발·두 번째",
-      "text": "해석, 변화의 이치"
+      "text": "해석, 융합의 이치"
     },
     {
       "id": "200003",
@@ -1803,7 +1803,7 @@
     },
     "11360002": {
       "name": "탐지 융합로",
-      "description": "원소전투 스킬 발동 후 생성되는 에너지 장치. 짧은 터치 시 <span style=\"color:#FFD780FF\">안정</span> 상태의 융합로를 생성하고, 홀드 시 <span style=\"color:#FFD780FF\">과열</span> 상태의 융합로를 생성한다.<br/><br/><span style=\"color:#FFD780FF\">탐지 융합로·안정</span><br/>·주변의 적을 지속적으로 따라다니며 간헐적으로 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/>·미탸가 보유한 <span style=\"color:#FFD780FF\">융합 비콘</span>이 최대치에 도달했을 때, 새로 생성된 <span style=\"color:#FFD780FF\">융합 비콘</span>은 해당 장치에 소모되며 별 초전도 반응 피해로 간주되는 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/>·지속 시간이 종료되거나 <span style=\"color:#FFD780FF\">탐지 융합로</span>를 다시 생성할 때, 보유한 모든 <span style=\"color:#FFD780FF\">융합 비콘</span>을 소모하고 소모된 개수에 따라 별 초전도 반응 피해로 간주되는 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/><br/><span style=\"color:#FFD780FF\">탐지 융합로·과열</span><br/>·해당 장치가 존재하고 미탸가 최소 1개의 <span style=\"color:#FFD780FF\">융합 비콘</span>을 보유하고 있을 때, 미탸는 스태미나를 소모하지 않는 특수 강공격 <span style=\"color:#FFD780FF\">융합 폭발</span>을 발동할 수 있다",
+      "description": "원소전투 스킬 발동 후 생성되는 에너지 장치. 짧은 터치 시 <span style=\"color:#FFD780FF\">안정</span> 상태의 융합로를 생성하고, 홀드 시 <span style=\"color:#FFD780FF\">과열</span> 상태의 융합로를 생성한다.<br/><br/><span style=\"color:#FFD780FF\">탐지 융합로·안정</span><br/>·주변의 적을 지속적으로 따라다니며 간헐적으로 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/>·미탸가 보유한 <span style=\"color:#FFD780FF\">융합 비콘</span>이 최대치에 도달 시, 새로 생성된 <span style=\"color:#FFD780FF\">융합 비콘</span>은 해당 장치에 소모되며 별 초전도 반응 피해로 간주되는 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/>·지속 시간이 종료되거나 <span style=\"color:#FFD780FF\">탐지 융합로</span>를 다시 생성 시, 보유한 모든 <span style=\"color:#FFD780FF\">융합 비콘</span>을 소모하고 소모된 개수에 따라 별 초전도 반응 피해로 간주되는 <span style=\"color:#FFACFFFF\">번개 원소 범위 피해</span>를 준다.<br/><br/><span style=\"color:#FFD780FF\">탐지 융합로·과열</span><br/>·해당 장치가 존재하고 미탸가 최소 1개의 <span style=\"color:#FFD780FF\">융합 비콘</span>을 보유 시, 미탸는 스태미나를 소모하지 않는 특수 강공격 <span style=\"color:#FFD780FF\">융합 폭발</span>을 발동할 수 있다",
       "color": ""
     }
   }

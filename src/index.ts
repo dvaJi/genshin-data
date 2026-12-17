@@ -137,7 +137,7 @@ export default class GenshinData {
    * @returns The current game version. 
    */
   getGameVersion(): string {
-    return '7.2';
+    return '7.3';
   }
 
   private async findByFolder<T>(
