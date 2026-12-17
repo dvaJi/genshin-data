@@ -1,3 +1,17 @@
+## [0.66.0](https://github.com/dvaJi/genshin-data/compare/0.65.1...0.66.0) (2026-12-16)
+
+### Features
+
+- GI data **v7.3**: 2 new characters (Danica, Anastasya), 3 new weapons (Starsealed Edict,
+  Silverdawn, Torrents of Spring), 2 new artifact sets (Epochal Advent, Empyrean Sojourn), new
+  Snezhnaya foods, 36 furnishings, 2 living beings, 3 namecards, 4 archive books, 17 Travel Log
+  quests and 5 new TCG cards (Linnea + 4 action cards)
+- food/: 2 new collectible ice creams backfilled from yatta (Anastasya-/Danica-Themed — no
+  `CookRecipeExcelConfigData` row exists in the dump), same pattern as the 7.1/7.2 ice creams
+- weapon_skins/: the Exaiphanes Blade skin split upstream into Brilliance and First Light
+- achievements/: the Snezhnaya series renamed upstream to "Pale Star's Sacred City of Ice"
+- `getGameVersion()` bumped to 7.3
+
 ## [0.65.1](https://github.com/dvaJi/genshin-data/compare/0.65.0...0.65.1) (2026-11-04)
 
 ### Fixes
